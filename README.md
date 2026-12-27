@@ -16,3 +16,7 @@ benchmark (regular incidence up to 14x); T=64 regular k5 file
 sample outputs 2 / -1.
 
 MIT — see LICENSE.
+
+[![made on make.fun](https://make.fun/badge/made)](https://make.fun)
+[![built for the make.fun bounty](https://make.fun/badge/bounty/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499)](https://make.fun/bounty/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499)
+[![check it on make.fun](https://make.fun/badge/check)](https://make.fun/bounty/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499)
